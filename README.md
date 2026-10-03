@@ -1,27 +1,27 @@
-# Northstar Daily Guide
+# The Guided Life
 
-A private-first static Progressive Web App. Data stays in the browser using localStorage.
+A responsive coaching website for The Guided Life, built with Next.js and ready for Vercel.
+
+## Before publishing
+
+1. Replace the illustrated portrait placeholder in the About section with your own photo when ready.
+2. Confirm that `hello@theguided.life` is the right inbox for class signups. To use another address, set `NEXT_PUBLIC_CONTACT_EMAIL` in Vercel.
+3. Create the recurring Zoom meeting and reply to new signup emails with the meeting link.
 
 ## Run locally
-Open `index.html`, or run a local server:
 
 ```bash
-python3 -m http.server 8000
+npm install
+npm run dev
 ```
 
-Then open http://localhost:8000.
+Open http://localhost:3000.
 
-## Deploy free
-Upload this folder to GitHub and connect the repository to Vercel, or enable GitHub Pages.
+## Deploy to Vercel
 
-## Current MVP
-- North Star / values tab
-- Time-aware daily guide
-- Editable routines, reminders, and not-to-dos
-- Daily checkboxes and reflection
-- Seven-day completion pattern
-- Local JSON data export
-- Installable home-screen PWA
+1. Upload these files to a new GitHub repository.
+2. In Vercel, choose **Add New → Project** and import the repository.
+3. Keep the detected Next.js defaults and deploy.
+4. Add `theguided.life` under **Settings → Domains**.
 
-## Later evolution
-Accounts, coach/client workspaces, personalized plans, scheduled and location-aware cues, secure cloud storage, subscriptions, and clinician-reviewed health guidance.
+If your signup address is not `hello@theguided.life`, add an environment variable in Vercel named `NEXT_PUBLIC_CONTACT_EMAIL` with your preferred address, then redeploy.
